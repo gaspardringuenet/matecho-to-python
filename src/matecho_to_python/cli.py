@@ -65,8 +65,8 @@ def parse_cli() -> argparse.Namespace:
     parser.add_argument(
         "--zarr-format",
         type=int,
-        default=2,
-        help="The desired zarr format to target (2 or 3) as of zarr v3. By default 2.",
+        default=3,
+        help="The desired zarr format to target (2 or 3) as of zarr v3. By default 3.",
     )
     parser.add_argument(
         "--log-level",
